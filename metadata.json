@@ -1,0 +1,8 @@
+{
+  "name": "CodeToVide",
+  "description": "A web platform that converts specific code snippets into matching video formats and generates custom design variations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
